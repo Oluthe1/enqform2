@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Page Title</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    
+</head>
+<body>
+    <header>Welcome to the Wecare website</header>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/advice">Advice</a></li>
+        <li><a href="/enquiry">Enquiry</a></li>
+    </ul>
+
+    {% if session.get("user_id") %}
+    <p>
+        Logged in as <strong>{{ session.get("username") }}</strong> |
+        <a href="/logout">Logout</a>
+    </p>
+    {% else %}
+    <p><a href="/login">Login</a> | <a href="/register">Register</a></p>
+    {% endif %}
+
+    <p>This website is here to assist you with questions and enquires you may have concerning your health</p>
+    <div class="buts">
+        <form action="/enquiry">
+            <button type="submit" class="btn btn-primary btn-md">Please use this to access the enquiry form</button>
+        </form>
+
+        <form action="/advice">
+            <button  type="submit" class="btn btn-primary btn-md">Please use this to access the advice page</button>
+        </form>
+    </div>
+
+</body>
+</html>
+
+

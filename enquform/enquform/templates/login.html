@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <!-- Copy the same CSS <link> line from index.html if you have one -->
+</head>
+<body>
+    <h1>Login</h1>
+    <!-- Flash messages -->
+    {% with messages = get_flashed_messages() %}
+    {% if messages %}
+    <ul>
+        {% for msg in messages %}
+        <li>{{ msg }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% endwith %}
+    <form method="POST">
+        <label>Username</label><br>
+        <input type="text" name="username" required><br><br>
+        <label>Password</label><br>
+        <input type="password" name="password" required><br><br>
+        <button type="submit">Login</button>
+    </form>
+    <p>No account? <a href="/register">Register here</a></p>
+    <p><a href="/">Back to home</a></p>
+</body>
+</html>

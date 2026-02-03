@@ -1,0 +1,89 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #212529;
+    align-content: center;
+}
+
+
+
+/* This targets any element with the class "heading" */
+header {
+    color: #58da8a;
+    font-size: 65px;
+    font-weight: bold;
+    margin-bottom: 0px;
+    background-color: #3b2858;
+    text-align: center;
+    padding: 10px;
+}
+
+
+h1 {
+    color: #212529;
+    background-color: #044481;
+    text-align: center;
+    font-size: 2.5rem;
+    margin-top: 0px;
+    font-weight: bold;
+}
+
+.buts {
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center; /* Centers vertically */
+    height: 20vh; /* Sets height to full screen */
+    gap: 15px;
+}
+
+p {
+    text-align: center;
+    font-size: 1.1em;
+    color: #212529;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    margin-top: 50px;
+}
+
+a {
+    color: #004080;
+    text-decoration: none;
+}
+
+a:hover {
+        text-decoration: underline;
+    }
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #c3ad97;
+}
+
+ul li {
+        float: left;
+    }
+
+ul li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+    ul li a:hover {
+        background-color: #111111;
+        text-decoration-line: none;
+    }

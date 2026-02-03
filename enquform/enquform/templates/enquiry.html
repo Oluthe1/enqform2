@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='inmex.css') }}">
+</head>
+<body>
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/advice">Advice</a></li>
+        <li><a href="/enquiry">Enquiry</a></li>
+    </ul>
+    <h2>Wecare medical enquiry form</h2>
+    <div class="contacts">
+        <form id="contact-form" action="/enquiry" method="POST">
+            <label for="fname">First name:</label><br>
+            <input type="text" id="fname" name="fname" required><br><br>
+            <label for="lname">Last name:</label><br>
+            <input type="text" id="lname" name="lname" required><br><br>
+            <label for="email">Enter your email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+            <label for="phone number">Enter your phone number:</label><br>
+            <input type="number" id="phone number" name="phone number" required><br><br>
+            <label for="textbox">Enter your enquiry:</label><br>
+            <textarea name="message" rows="10" cols="30" required></textarea><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </div>
+    
+
+    <p>Please fill this form to enter your enquiry</p>
+
+</body>
+</html>
+
